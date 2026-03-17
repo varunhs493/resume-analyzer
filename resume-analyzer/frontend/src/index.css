@@ -1,0 +1,138 @@
+/* 🌐 Font Import */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap');
+
+/* ================= ROOT ================= */
+:root {
+  --text: #e2e8f0;            /* brighter text */
+  --text-h: #ffffff;          /* headings */
+  --bg: #0f172a;              /* background */
+  --border: #334155;          /* improved border visibility */
+  --card-bg: #1e293b;
+  --accent: #3b82f6;
+  --accent-hover: #2563eb;
+  --shadow: rgba(0, 0, 0, 0.5) 0 8px 20px;
+
+  font-family: 'Poppins', sans-serif;
+  font-size: 16px;
+  background: var(--bg);
+  color: var(--text);
+}
+
+/* ================= BODY ================= */
+body {
+  margin: 0;
+  padding: 0;
+  background: var(--bg);
+  color: var(--text);
+}
+
+/* ================= ROOT CONTAINER ================= */
+#root {
+  max-width: 900px;
+  margin: auto;
+  padding: 30px 20px;
+  text-align: center;
+}
+
+/* ================= HEADINGS ================= */
+h1, h2, h3 {
+  color: var(--text-h);
+  font-weight: 600;
+  margin-bottom: 10px;
+}
+
+h1 {
+  font-size: 42px;
+  text-shadow: 0 0 10px rgba(59, 130, 246, 0.3); /* subtle glow */
+}
+
+h2 {
+  font-size: 24px;
+}
+
+/* ================= INPUT ================= */
+input {
+  width: 100%;
+  padding: 12px;
+  border-radius: 8px;
+  border: 1px solid var(--border);
+  background: #020617;
+  color: #ffffff;
+  font-size: 15px;
+  outline: none;
+  transition: 0.3s;
+}
+
+input::placeholder {
+  color: #94a3b8;
+}
+
+input:focus {
+  border-color: var(--accent);
+  box-shadow: 0 0 10px rgba(59, 130, 246, 0.6);
+}
+
+/* ================= BUTTON ================= */
+button {
+  background: linear-gradient(135deg, var(--accent), var(--accent-hover));
+  border: none;
+  color: white;
+  padding: 10px 18px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 16px rgba(59, 130, 246, 0.5);
+}
+
+/* ================= CARD ================= */
+.card {
+  background: var(--card-bg);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  padding: 20px;
+  margin-top: 20px;
+  box-shadow: var(--shadow);
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-4px);
+}
+
+/* ================= TEXT ================= */
+p {
+  font-size: 14px;
+  line-height: 1.6;
+  color: var(--text);
+}
+
+/* ================= SMALL TEXT ================= */
+small {
+  color: #94a3b8;
+}
+
+/* ================= SCROLLBAR ================= */
+::-webkit-scrollbar {
+  width: 6px;
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--accent);
+  border-radius: 10px;
+}
+
+/* ================= RESPONSIVE ================= */
+@media (max-width: 768px) {
+  h1 {
+    font-size: 28px;
+  }
+
+  input {
+    font-size: 13px;
+  }
+}
